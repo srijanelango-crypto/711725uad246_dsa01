@@ -1,19 +1,13 @@
-def is_palindrome(s):
-    left, right = 0, len(s) - 1
+def is_palindrome(word):
+    word = word.lower()
+    left, right = 0, len(word) - 1
     while left < right:
-        while left < right and not s[left].isalnum():
-            left += 1
-        while left < right and not s[right].isalnum():
-            right -= 1
-
-        if s[left].lower() != s[right].lower():
+        if word[left] != word[right]:
             return False
-
         left += 1
         right -= 1
-
     return True
 
 
-print(is_palindrome("A man, a plan, a canal: Panama"))
-print(is_palindrome("race a car"))
+print(is_palindrome("Racecar"))  # True
+print(is_palindrome("Python"))   # False
