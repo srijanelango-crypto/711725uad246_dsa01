@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T08:52:33Z",
+  "generated_at": "2026-12-16T09:05:26Z",
   "installation_id": "2c53104c-70b6-44fa-ade9-8e6e881e8827",
   "integrity_flags": [],
-  "log_head_hash": "2530919730809a5a880b9b91bac8c5c1f4fde74348b648b2a0045b6f21b187cd",
-  "log_head_seq": 101,
-  "previous_commit": "ca4b2909f880f4fe8730d7d47f33a9430a1b9c1d",
-  "previous_snapshot_hash": "dc00a43128c75f759fdbe5baee13437b279297dbab149c8dad9506d83d0a185b",
+  "log_head_hash": "1eb950e2e79beeeafc077a67da44d9b934fbf3d7758800d2d66e61bf67ff8530",
+  "log_head_seq": 114,
+  "previous_commit": "b6e5cd4dce651d955ff0d8fd7b354f61aba118a7",
+  "previous_snapshot_hash": "da0ef728b6597726aad37140c613b887971d5472525466835cabbf039ccda23f",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "9b106027-47ec-494f-94cd-c9e458001920",
+  "snapshot_id": "829e3924-73ba-410d-bed5-b2f63ea3abbf",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -473,7 +473,7 @@
         "activities": [
           {
             "activity_id": "m5-base-case",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -572,7 +572,7 @@
           },
           {
             "activity_id": "m5-predict-countdown",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -581,7 +581,7 @@
           },
           {
             "activity_id": "m5-predict-fib",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -590,7 +590,7 @@
           },
           {
             "activity_id": "m5-predict-unwind",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -609,7 +609,10 @@
         ],
         "activities_passed": 13,
         "activities_total": 16,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 7000,
+          "score": 7000
+        },
         "module_id": "m5-recursion-trees-grids"
       },
       {
@@ -723,7 +726,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 379
+    "xp_total": 383
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
